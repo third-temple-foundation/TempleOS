@@ -1,0 +1,29 @@
+TEMPLEOS SOURCE RECORD 0001
+2026-12-07
+
+SOURCE
+https://github.com/cia-foundation/TempleOS/tree/c26482bb6ad3f80106d28504ec5db3c6a360732c
+commit c26482bb6ad3f80106d28504ec5db3c6a360732c
+
+These files were retrieved from a third-party archive. They are not
+independently authenticated against a release ISO. No changes were made.
+Paths below are relative to original/.
+
+BYTES   GIT BLOB SHA-1                            PATH
+189760  48a038bdbde6c3d4d1b96ed9dbe5ddd7481504c3  0000Boot/0000Kernel.BIN.C
+1107    66b79694039fc4b2f41efa3fd4a4afb15d2629cd  ReadMe.TXT
+1158    254d7826ade56664147c6eeb556016cb7ff7088e  StartOS.HC
+427     6183ffcd7d16ee036b4a30aae39a1be596133606  MakeHome.HC
+
+Source and destination blob identities matched at transfer.
+
+ISO TARGET
+https://templeos.org/Downloads/TempleOS.ISO
+https://mirror.clarkson.edu/templeos/Downloads/TempleOS.ISO
+Expected bytes: 17350656
+Published MD5: 2facf5d7cfa08de4c47aede4a64cfb44
+Manifest: https://templeos.org/Downloads/md5sums.txt
+Both binary downloads failed with curl exit 6 (DNS).
+SHA-256: not calculated for ISO. ISO not acquired. Boot not tested.
+
+Full source tree and original Git history are not yet mirrored.
